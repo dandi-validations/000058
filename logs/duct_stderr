@@ -1,0 +1,46 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 02:11:16,823 [    INFO] Validating 17 files
+2026-12-13 02:11:17,633 [    INFO] [1/17] dataset_description.json: 16 issues
+2026-12-13 02:11:17,690 [ WARNING] No BIDS reference root provided.
+2026-12-13 02:11:17,691 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 02:11:17,724 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 02:11:17,724 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 02:11:17,733 [    INFO] [2/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_T2starmap.json: OK
+2026-12-13 02:11:17,777 [    INFO] [3/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_Sse.json: OK
+2026-12-13 02:11:17,821 [    INFO] [4/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_flip-4_VFA.nii.gz: OK
+2026-12-13 02:11:17,866 [    INFO] [5/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_flip-1_VFA.nii.gz: OK
+2026-12-13 02:11:17,909 [    INFO] [6/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_PDmap.json: OK
+2026-12-13 02:11:17,953 [    INFO] [7/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_flip-3_VFA.nii.gz: OK
+2026-12-13 02:11:17,998 [    INFO] [8/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_flip-2_VFA.json: OK
+2026-12-13 02:11:18,042 [    INFO] [9/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_T1map.nii.gz: OK
+2026-12-13 02:11:18,087 [    INFO] [10/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_PDmap.nii.gz: OK
+2026-12-13 02:11:18,130 [    INFO] [11/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_Sse.nii.gz: OK
+2026-12-13 02:11:18,175 [    INFO] [12/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_flip-2_VFA.nii.gz: OK
+2026-12-13 02:11:18,219 [    INFO] [13/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_flip-1_VFA.json: OK
+2026-12-13 02:11:18,263 [    INFO] [14/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_flip-4_VFA.json: OK
+2026-12-13 02:11:18,307 [    INFO] [15/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_T2starmap.nii.gz: OK
+2026-12-13 02:11:18,349 [    INFO] [16/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_T1map.json: OK
+2026-12-13 02:11:18,393 [    INFO] [17/17] derivatives/fitparmms/Siemens/sub-MITU01/ses-MR/anat/sub-MITU01_ses-MR_flip-3_VFA.json: OK
+2026-12-13 02:11:18,395 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 33
+By severity:
+  ERROR: 5
+  HINT: 11
+  INFO: 17
+By validator:
+  dandi: 18
+  bids-validator-deno: 15
+By standard:
+  DANDI-LAYOUT: 18
+  BIDS: 15
+2026-12-13 02:11:18,395 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.11.14Z-4118.log
+2026-12-13 02:11:18,979 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.11.18Z-5061.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
